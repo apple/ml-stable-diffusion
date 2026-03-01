@@ -2,7 +2,7 @@
 
 Run Stable Diffusion on Apple Silicon with Core ML
 
-[\[Blog Post\]](https://machinelearning.apple.com/research/stable-diffusion-coreml-apple-silicon) [\[BibTeX\]](#bibtex)
+[Blog Post](https://machinelearning.apple.com/research/stable-diffusion-coreml-apple-silicon) [BibTeX](#bibtex)
 
 
 This repository comprises:
