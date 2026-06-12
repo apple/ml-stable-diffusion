@@ -2,8 +2,10 @@ coremltools>=8.0
 diffusers[torch]==0.30.2
 diffusionkit==0.4.0
 torch
-transformers==4.44.2
+transformers==4.45.2
 scipy
+numpy<1.24; python_version < "3.12"
+numpy>=1.26,<3; python_version >= "3.12"
 scikit-learn
 pytest
 invisible-watermark
