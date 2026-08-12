@@ -23,7 +23,9 @@ Model Conversion:
 
  macOS  | Python | coremltools |
 :------:|:------:|:-----------:|
-  13.1  | 3.8    |    7.0      |
+  13.1  | 3.8+   |    8.0+     |
+
+Install the conversion toolchain with `pip install -r requirements.txt`. That file pins the supported set (for example `coremltools>=8.0` and `diffusers[torch]==0.30.2`).
 
 Project Build:
 
